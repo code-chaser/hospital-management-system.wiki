@@ -53,7 +53,7 @@ ___
 
   <br>
   
-### DATA SORAGE
+### DATA STORAGE
   - for data storage details: kindly refer to this [link](https://github.com/code-chaser/hospital-management-system/blob/main/data/README.md) 
   ___
   
