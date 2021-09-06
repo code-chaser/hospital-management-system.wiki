@@ -54,7 +54,7 @@ ___
   <br>
   
 ### DATA STORAGE
-  - for data storage details: kindly refer to this [link](https://github.com/code-chaser/hospital-management-system/blob/main/data/README.md) 
+  - for data storage details: kindly refer to this [link](https://github.com/code-chaser/hospital-management-system/wiki/Data-Storage-Details) 
   ___
   
   <br>
