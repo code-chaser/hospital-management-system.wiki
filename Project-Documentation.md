@@ -6,10 +6,10 @@ ___
 
 
 #### GO TO:
-- [**GOALS & OBJECTTIVES**](https://github.com/code-chaser/hospital-management-system/wiki/Developer's-Documentation#-goals--objecttives)
-- [**SYSTEM DESIGN**](https://github.com/code-chaser/hospital-management-system/wiki/Developer's-Documentation#system-design)
-- [**DATA STORAGE**](https://github.com/code-chaser/hospital-management-system/wiki/Developer's-Documentation#data-storage)
-- [**IMPLEMENTATION**](https://github.com/code-chaser/hospital-management-system/wiki/Developer's-Documentation#implementation)
+- [**GOALS & OBJECTTIVES**](https://github.com/code-chaser/hospital-management-system/wiki/Project-Documentation#-goals--objecttives)
+- [**SYSTEM DESIGN**](https://github.com/code-chaser/hospital-management-system/wiki/Project-Documentation#system-design)
+- [**DATA STORAGE**](https://github.com/code-chaser/hospital-management-system/wiki/Project-Documentation#data-storage)
+- [**IMPLEMENTATION**](https://github.com/code-chaser/hospital-management-system/wiki/Project-Documentation#implementation)
 
 ___
 
