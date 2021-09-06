@@ -6,9 +6,9 @@ ___
 
 
 ## Check Out
-- [Project Documentation](https://github.com/code-chaser/hospital-management-system/blob/main/docs/project-documentation.md)
-- [User Manual](https://github.com/code-chaser/hospital-management-system/blob/main/docs/user-manual.md) - for set-up instructions, features & limitations.
-- [Data Storage Details](https://github.com/code-chaser/hospital-management-system/blob/main/data/README.md)
+- [Project Documentation](https://github.com/code-chaser/hospital-management-system/wiki/Project-Documentation)
+- [User Manual](https://github.com/code-chaser/hospital-management-system/wiki/User-Manual) - for set-up instructions, features & limitations.
+- [Data Storage Details](https://github.com/code-chaser/hospital-management-system/wiki/Data-Storage-Details)
 
 ___
 
