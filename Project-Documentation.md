@@ -31,7 +31,6 @@ ___
 |<h4>GOAL 8 :&nbsp; &nbsp; keep a history record of all the entities</h4><hr><h4>OBJECTIVES :</h4><ul><li>for all the entities, create **`*History.csv`** files for storing their data even after the entity is no longer a part of the hospital;<li>in the `add/register` funtions of all the entities after adding them to their corresponding static map, create a record of them in their corresponding `*History.csv` file as well;<li>the history records are of not much use for the functionalitites, so, no need to create seperate static maps for them, whenever needed they can be directly accessed through file handling;|
 ___
 
-  <br>
   
 ### SYSTEM DESIGN
   
@@ -51,13 +50,11 @@ ___
 
 ___
 
-  <br>
   
 ### DATA STORAGE
   - for data storage details: kindly refer to this [link](https://github.com/code-chaser/hospital-management-system/wiki/Data-Storage-Details) 
-  ___
+___
   
-  <br>
   
 ### IMPLEMENTATION
   
@@ -361,7 +358,6 @@ ___
     }
     ```
 
-<br>
 
 ___
 ___
