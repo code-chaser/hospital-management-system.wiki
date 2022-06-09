@@ -1,6 +1,6 @@
 # hospital-management-system &nbsp; ![Generic badge](https://img.shields.io/badge/Semester-Project-red.svg) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://en.wikipedia.org/wiki/MIT_License) [![Project Repository](https://img.shields.io/badge/Project-Repository-blue.svg)](https://github.com/code-chaser/hospital-management-system) <!--![views](https://visitor-badge.glitch.me/badge?page_id=code-chaser.hospital-management-system)--> &nbsp;
 ## Introduction
-a hospital management system, made using object oriented programming and file handling in C++, that keeps records of doctors & their appointments, patients, staff, ambulances, etc. ...
+A hospital management system, made using object oriented programming and file handling in C++, that keeps records of doctors & their appointments, patients, staff, ambulances, etc. ...
 
 ___
 
